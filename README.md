@@ -1,4 +1,4 @@
-# Electrical Testings (3) — Power Electronics (PME 526)
+# Electrical Testings — Power Electronics
 **MATLAB / Simulink Simulation Models (Simscape Electrical)**
 
 This repository contains the complete set of single-phase and three-phase uncontrolled and controlled rectifier simulation models developed during the course.
